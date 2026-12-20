@@ -28,7 +28,8 @@ Here are some ideas to get you started:
 - FigmaMakeハッカソン Soul in the Machine賞
 - 技育CAMPハッカソンVol.3 2026 最優秀賞
 - 技育博 vol.2 2026 スポンサー賞×2
-- 技育展　2026 スポンサー賞
+- 技育展 2026 スポンサー賞
+- 技育CAMPハッカソンVol.7 2026 サポーターズ賞
 
 ### My Skills⚡
 
